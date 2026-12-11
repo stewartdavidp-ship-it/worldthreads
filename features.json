@@ -1,0 +1,468 @@
+{
+  "app": "WorldThreads",
+  "paths": {
+    "web": [
+      "./"
+    ]
+  },
+  "features": [
+    {
+      "id": "learn-intro",
+      "what": "Three-screen introduction: what the site is for, AI as a partner, and how to investigate",
+      "service": "app-only",
+      "web": {
+        "state": "has",
+        "how": "The learning guide, or ?learn=worldthreads"
+      }
+    },
+    {
+      "id": "quote-practice",
+      "what": "Quote research practice: trace where a famous quote came from on Quotle.info, choose a research request, judge a reviewer, then carry the method into the harvest story",
+      "service": "app-only",
+      "web": {
+        "state": "has",
+        "how": "Story shelf, or ?practice=quotle"
+      }
+    },
+    {
+      "id": "research-bridge",
+      "what": "Research bridge screens: an arguable thesis, how the evidence fits together, and the copy, ask, bring back and check workflow with an assistant",
+      "service": "app-only",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "everyday-plan",
+      "what": "Everyday research plan: use the same method for purchases, news and work, with a personal prompt to copy and a Markdown download",
+      "service": "app-only",
+      "uses": [
+        "copy"
+      ],
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "ai-investigation",
+      "what": "First AI investigation: copy a research prompt, ask your own chat assistant, paste its answer back, check it against a source passage and write your own explanation; download the whole investigation",
+      "service": "app-only",
+      "uses": [
+        "copy"
+      ],
+      "web": {
+        "state": "has",
+        "how": "Harvest story, or ?investigate=harvests"
+      }
+    },
+    {
+      "id": "prompt-practice",
+      "what": "Prompt practice: write your own first prompt, bring back the plain answer, then ask your assistant for coached feedback on the prompt (two strengths, two improvements) and disagree with it if you like",
+      "service": "app-only",
+      "uses": [
+        "copy"
+      ],
+      "note": "The feedback comes from the person's own assistant; the site gives no score or grade",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "chat-assistant",
+      "what": "Remembered chat assistant: pick one of eleven assistants or any chat web address once, then one Open link beside Copy research prompt",
+      "service": "proposed:own-ai-assistant",
+      "uses": [
+        "dialogs"
+      ],
+      "note": "Opening the link never sends the prompt; the person pastes it",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "story-shelf",
+      "what": "Choose a story: three guided starting points, each with its own question, plus a short story-first opening",
+      "service": "app-only",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "year-1816",
+      "what": "Why was 1816 the Year Without a Summer? entry, with an illustrated eruption scene in three stages that can play, pause and scrub",
+      "service": "app-only",
+      "note": "Honors reduced motion",
+      "web": {
+        "state": "has",
+        "how": "?story=1816"
+      }
+    },
+    {
+      "id": "story-harvests",
+      "what": "Harvest story: why the same year had different outcomes in the Czech Lands and Korea, with a rain-and-season calendar, scope comparison, price-page reading, crop reports and a link-by-link argument you can download",
+      "service": "app-only",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "story-relief",
+      "what": "Relief story: relief was ordered, did it reach people? Clue-reading tasks, a purchases, decree and household-receipt trace, and a citation trail into the underlying study",
+      "service": "app-only",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "story-andes",
+      "what": "Andes story: what made crossing the Andes possible? An animated panorama of the scenes, a field dispatch to read, record pairs to connect, a later stores report, a transport comparison and research questions",
+      "service": "app-only",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "andes-synthesis",
+      "what": "Andes source comparison with your AI assistant: copy a comparison prompt or download the full page for it, bring its reply back, or review the evidence without one",
+      "service": "app-only",
+      "uses": [
+        "copy"
+      ],
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "story-proposal",
+      "what": "Propose a fact or connection from a story, saved in this browser and downloadable as JSON",
+      "service": "app-only",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "primary-images",
+      "what": "Historical image viewers with selectable views, dates and catalogue links (the 1818 Frankenstein title page, Laennec's stethoscope)",
+      "service": "app-only",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "journey",
+      "what": "Your journey: a scene-position bar in the header and a dialog with where you are, the next scene, what you've done, the next source check, case requirements and the field journal",
+      "service": "app-only",
+      "uses": [
+        "dialogs"
+      ],
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "badges",
+      "what": "Badges and points toward the optional 1816 Evidence Expedition goal, with icons that explain each badge on hover, focus or tap",
+      "service": "app-only",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "case-files",
+      "what": "Case files: build a guided case from supporting records, an evidence limit and a next research move; download it as Markdown",
+      "service": "app-only",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "evidence-challenge",
+      "what": "Evidence challenge: name a rival explanation and what evidence would tell the two apart",
+      "service": "app-only",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "thesis",
+      "what": "Thesis workspace: question, argument, methods, claim-and-evidence entries, counterargument, revision criteria, chapters and a research plan; download a Markdown draft with a bibliography",
+      "service": "app-only",
+      "web": {
+        "state": "has",
+        "how": "Use this thread as a thesis investigation, on any thread"
+      }
+    },
+    {
+      "id": "thesis-overview",
+      "what": "My working explanation: an overview of the thesis stages, the records to connect and what is still to investigate",
+      "service": "app-only",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "evidence-board",
+      "what": "Evidence board: mark each record as support, challenge, context or unresolved, and say why",
+      "service": "app-only",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "research-desk",
+      "what": "Research desk: turn a dead end into a research task, then prepare and copy a research brief for your assistant",
+      "service": "app-only",
+      "uses": [
+        "copy"
+      ],
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "local-candidates",
+      "what": "Bring outside findings back as JSON, kept as unreviewed local candidates beside the registered evidence; exclude an unusable one with a reason",
+      "service": "app-only",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "portfolio",
+      "what": "File a thesis version to a portfolio and download the filed version",
+      "service": "app-only",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "panel-review",
+      "what": "Panel review: copy a review request for your assistant, bring the critique back, and see each concern placed on your filed evidence path with its source lineage",
+      "service": "app-only",
+      "uses": [
+        "copy"
+      ],
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "panel-response",
+      "what": "Respond to each critique (accept, investigate, keep with reasons, narrow or suspend) and download the portfolio, critique and responses together",
+      "service": "app-only",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "work-safety",
+      "what": "Unsaved-work protection: a recovery download when saving fails, a choice when two tabs edit the same draft, and a download of the original data when saved data can't be read",
+      "service": "app-only",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "research-library",
+      "what": "Research library: search, filter and sort every observation by place, topic, region, time window, evidence type and system",
+      "service": "find",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "evidence-map",
+      "what": "World map of where the evidence sits; choose a region to filter its records",
+      "service": "app-only",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "thread-page",
+      "what": "A page for each historical thread: its sourced connections, mechanism ideas, a starting question and a way into a thesis",
+      "service": "app-only",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "record-details",
+      "what": "Record details: what the record reports, its limits, numbers, the source to read and its context",
+      "service": "app-only",
+      "uses": [
+        "dialogs"
+      ],
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "connection-details",
+      "what": "Why are these linked? A dialog for each connection with the evidence for it",
+      "service": "app-only",
+      "uses": [
+        "dialogs"
+      ],
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "research-gaps",
+      "what": "Research gaps: each open question with the evidence added so far and its related threads",
+      "service": "app-only",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "objects-browse",
+      "what": "People, places & things: browse by type with symbols and counts, search by name or alternate name, with matches in other types",
+      "service": "find",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "object-page",
+      "what": "A page for each person, place or thing: connections in and out, the evidence and sources about it, threads to enter and a research question for a missing influence",
+      "service": "app-only",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "display",
+      "what": "Theme (auto, light, dark) and four text sizes, saved on this device",
+      "service": "display",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "reading-support",
+      "what": "Reading support: more guidance, some guidance or in depth, with word help and plain form labels",
+      "service": "app-only",
+      "note": "Plain reading guides exist for the Andes story; see reading-guides-other-stories",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "keyboard",
+      "what": "Works with a keyboard throughout, with focus returned after dialogs and reduced motion honored",
+      "service": "accessibility",
+      "note": "Checked by automated keyboard and sampled axe tests; no screen-reader or human review yet",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "back-button",
+      "what": "The browser's back and forward buttons move between scenes and dialogs",
+      "service": "app-only",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "direct-links",
+      "what": "Direct links that open a lesson: ?learn=worldthreads, ?practice=quotle, ?investigate=harvests and ?story=1816",
+      "service": "app-only",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "saved-in-browser",
+      "what": "Progress, writing and preferences saved in this browser, no account needed, and kept in step across open tabs",
+      "service": "app-only",
+      "note": "Nothing syncs between people or devices",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "loading",
+      "what": "A loading message, and a way to recover and report it when the evidence collection fails to load",
+      "service": "app-only",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "feedback",
+      "what": "Share feedback from anywhere, even over an evidence dialog: a problem, suggestion, question or historical correction, an optional email for a reply, the exact context shown before sending, optional device details, and retries that never send twice",
+      "service": "feedback",
+      "uses": [
+        "dialogs"
+      ],
+      "note": "Goes to a private inbox read in Cloudflare's dashboard; there is no inbox page in the app",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "reading-guides-other-stories",
+      "what": "Plain reading guides and word help in the harvest and relief stories",
+      "service": "app-only",
+      "need": "Younger readers get short guides and word help in the Andes story only, so the other two stories' source notes are harder for them",
+      "asked": {
+        "by": "session",
+        "why": "Left open after the reading-support prototype: other-story support (docs/BACKLOG.md, 0.5.87 and 0.5.88)",
+        "date": "2026-11-04"
+      },
+      "when": "next",
+      "web": {
+        "state": "wanted"
+      }
+    },
+    {
+      "id": "fair-clue-choices",
+      "what": "Clue choices that don't give the answer away",
+      "service": "app-only",
+      "need": "Some wrong choices and titles cue the right answer, so a player can pass a step without comparing the evidence",
+      "asked": {
+        "by": "session",
+        "why": "Open finding SF-03 from an independent Safari visit, still open after 0.5.88 (docs/BACKLOG.md)",
+        "date": "2026-11-04"
+      },
+      "when": "next",
+      "web": {
+        "state": "wanted"
+      }
+    },
+    {
+      "id": "ai-practice-in-thesis",
+      "what": "Attach an AI practice record to a chosen thesis or portfolio",
+      "service": "app-only",
+      "need": "A learner's AI practice and their thesis are separate files, so a reviewer can't see the practice behind an argument",
+      "asked": {
+        "by": "session",
+        "why": "Follow-up priority 3 after 0.6.0 (docs/NEXT_ACTIONS.md)",
+        "date": "2026-11-04"
+      },
+      "when": "next",
+      "note": "Keep AI claims apart from evidence, keep old drafts, and only link when the learner chooses",
+      "web": {
+        "state": "wanted"
+      }
+    },
+    {
+      "id": "case-notebook",
+      "what": "A short case notebook in your own words, outside the full thesis",
+      "service": "app-only",
+      "need": "A player who wants to write down a first explanation has to face every academic thesis field",
+      "asked": {
+        "by": "session",
+        "why": "Prioritized work item 4, only if watching players supports it (docs/FLOW_CAPABILITIES.md)",
+        "date": "2026-10-16"
+      },
+      "when": "later",
+      "web": {
+        "state": "wanted"
+      }
+    }
+  ]
+}
